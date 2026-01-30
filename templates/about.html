@@ -1,0 +1,31 @@
+{% extends "base.html" %}                                                                                     <!--Jinja, użyj base.html jako szkieletu strony-->
+
+{% block content %}
+<h2>About the Project❓</h2>                                                                                  <!--Nagłówek poziomu 2, 1 jest już globalnie w base.html-->
+
+<p>                                                                                                           <!--paragraf-->
+Book Roulette is a simple web application created as a university project using Python and Flask.
+The main goal of the application is to help users manage their personal book collection
+and randomly select a book to read.
+</p>
+
+<p>
+The application allows users to:
+</p>
+
+<ul>                                                                                                           <!--ul - unordered list, lista nieuporządkowana-->
+    <li>log in using simple authentication system</li>                                                         <!--li - list item, pojedynczy element listy-->
+    <li>add books to a personal reading list</li>
+    <li>store book data in a database</li>
+    <li>display books sorted alphabetically</li>
+    <li>randomly choose a book from the list</li>
+</ul>
+
+<p>
+The backend of the application is written in Python using the Flask framework.
+Data is stored in a SQLite database with the help of SQLAlchemy ORM.
+The frontend is built using HTML templates and Bootstrap for styling.
+</p>
+
+<p>The project focuses on simplicity, usability and practical application of web development concepts.</p>
+{% endblock %}

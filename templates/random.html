@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Your random book 🎲</h2>
+
+<p>
+<strong>{{ book.title }}</strong><br>
+by {{ book.author }}
+</p>
+
+<a href="/random" class="btn btn-pink">Draw again</a>
+{% endblock %}

@@ -1,0 +1,18 @@
+{% extends "base.html" %}                                             <!--ta strona używa układu z base.html-->
+
+{% block content %}
+<h2>Your Book Shelf</h2>                                              <!--nagłówek <h2>, bo <h1> jest globalny-->
+
+{% if books %}                                                        <!--warunek czy są książki, sprawdzamy czy lista books nie jest pusta-->
+<ul>                                                                  <!--zaczynamy listę nieuporządkowaną-->
+    {% for book in books %}                                           <!--każda book to jeden obiekt klasy Book-->
+        <li>
+            <strong>{{ book.title }}</strong> — {{ book.author }}     <!--Jinja wyciąga dane z obiektu, to są kolumny z bazy danych; strong - pogrubia tytuł książki-->
+        </li>
+    {% endfor %}
+</ul>
+{% else %}                                                            <!--Co jeśli books jest puste?-->
+<p>No books yet. Add your first book!</p>                             <!--Wyświetla się komunikat dla użytkownika-->
+{% endif %}
+
+{% endblock %}
